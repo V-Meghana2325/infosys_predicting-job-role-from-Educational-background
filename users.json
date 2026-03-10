@@ -1,0 +1,36 @@
+{
+    "@Megha23": {
+        "password": "@Megha23",
+        "skills": [
+            "Python",
+            "Java",
+            "HTML",
+            "Node.js"
+        ],
+        "internship_domain": "AI/ML",
+        "project_domain": "AI/ML",
+        "degree": "B.TECH",
+        "university": "MallaReddy Engineering college for Women",
+        "cgpa": 9.5,
+        "certifications": [
+            "AWS"
+        ],
+        "prediction": "Machine Learning Engineer",
+        "confidence": 16,
+        "skill_gap": [
+            "NumPy",
+            "Pandas",
+            "Scikit-learn",
+            "TensorFlow",
+            "PyTorch"
+        ]
+    },
+    "@Megha": {
+        "password": "@Megha23",
+        "education": {
+            "college": "MALLAREDDY engineering",
+            "branch": "CSE",
+            "cgpa": "9.5"
+        }
+    }
+}

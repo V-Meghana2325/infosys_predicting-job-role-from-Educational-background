@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>Select Your Skills</h2>
+
+    <form method="POST">
+        <div class="skills-grid">
+
+            <label><input type="checkbox" name="skills" value="Python"> Python</label>
+            <label><input type="checkbox" name="skills" value="Java"> Java</label>
+            <label><input type="checkbox" name="skills" value="C++"> C++</label>
+            <label><input type="checkbox" name="skills" value="SQL"> SQL</label>
+            <label><input type="checkbox" name="skills" value="Flask"> Flask</label>
+            <label><input type="checkbox" name="skills" value="Django"> Django</label>
+            <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+            <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+            <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+            <label><input type="checkbox" name="skills" value="Machine Learning"> Machine Learning</label>
+            <label><input type="checkbox" name="skills" value="Data Analysis"> Data Analysis</label>
+            <label><input type="checkbox" name="skills" value="React"> React</label>
+
+        </div>
+
+        <button type="submit">Next → Projects</button>
+    </form>
+</div>
+
+{% endblock %}

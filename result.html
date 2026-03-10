@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card result-card">
+    <h2>Career Prediction</h2>
+
+    <h3 class="career">{{ career }}</h3>
+
+    <div class="confidence">
+        Confidence Level: <span class="percent">{{ confidence }}%</span>
+
+        <div class="progress-bar">
+            <div class="progress-fill" style="width: {{ confidence }}%;"></div>
+        </div>
+    </div>
+
+    <h4>Missing Skills:</h4>
+    <ul class="missing-list">
+        {% for m in missing %}
+            <li>{{ m }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+{% endblock %}

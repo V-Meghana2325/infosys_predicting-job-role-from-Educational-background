@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="profile-container">
+    <h2>My Profile</h2>
+
+    <form method="POST">
+
+        <div class="profile-section">
+            <h3>Education</h3>
+
+            <input type="text" name="first_name" value="{{ education[1] if education else '' }}" required>
+            <input type="text" name="last_name" value="{{ education[2] if education else '' }}" required>
+            <input type="number" name="age" value="{{ education[3] if education else '' }}" required>
+            <input type="text" name="college" value="{{ education[4] if education else '' }}" required>
+            <input type="text" name="branch" value="{{ education[5] if education else '' }}" required>
+            <input type="text" name="interest" value="{{ education[6] if education else '' }}" required>
+        </div>
+
+        <div class="profile-section">
+            <h3>Skills</h3>
+            {% for s in skills %}
+                <span class="skill-tag">{{ s }}</span>
+            {% endfor %}
+            <p class="note">Edit skills from Skills page.</p>
+        </div>
+
+        <div class="profile-section">
+            <h3>Project</h3>
+
+            <input type="text" name="project" value="{{ project[1] if project else '' }}" required>
+            <textarea name="technologies" required>{{ project[2] if project else '' }}</textarea>
+        </div>
+
+        <button type="submit">Update Profile</button>
+
+    </form>
+</div>
+
+{% endblock %}

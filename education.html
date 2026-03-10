@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>Education Details</h2>
+
+    <form method="POST">
+        <input type="text" name="first_name" placeholder="First Name" required>
+        <input type="text" name="last_name" placeholder="Last Name" required>
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="text" name="college" placeholder="College Name" required>
+        <input type="text" name="branch" placeholder="Branch" required>
+        <input type="text" name="interest" placeholder="Area of Interest" required>
+
+        <button type="submit">Next → Skills</button>
+    </form>
+</div>
+
+{% endblock %}

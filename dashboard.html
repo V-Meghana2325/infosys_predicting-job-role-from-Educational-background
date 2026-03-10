@@ -1,0 +1,27 @@
+<div class="navbar">
+<a href="/education">Education</a>
+<a href="/skills">Skills</a>
+<a href="/projects">Projects</a>
+<a href="/dashboard">Dashboard</a>
+<a href="/logout">Logout</a>
+</div>
+
+<div class="container">
+<div class="card">
+
+<h2>Predicted Career</h2>
+
+<div class="result-box">
+<h3>{{ career }}</h3>
+<p>Confidence: {{ confidence }}%</p>
+</div>
+
+<h3>Missing Skills</h3>
+<ul>
+{% for skill in missing %}
+<li>{{ skill }}</li>
+{% endfor %}
+</ul>
+
+</div>
+</div>
